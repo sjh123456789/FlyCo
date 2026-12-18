@@ -1,5 +1,7 @@
 # FlyCo
 
+[源码改动详解（逐文件对照官方 FlyCo）](CODE_CHANGES_CN.md)
+
 **本地扩展版** · [中文使用说明](USAGE_CN.md) · [Y20 模型](y20.fbx) · [与官方版本的差异](FlyCo_GitHub_Comparison_20261218.md)
 
 <div align="center">
