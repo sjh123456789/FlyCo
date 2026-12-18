@@ -1,0 +1,5 @@
+path:
+  - waypoints:
+    # scaled_model
+    # 起点: odom 相对 PlayStart 起飞后的位置, Z 抬到 7m
+    - [0.0, 0.0, 7.0, 0.0, 0.0]

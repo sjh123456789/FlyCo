@@ -1,0 +1,42 @@
+sam_tracking_node:
+  all_point_topic: "/server/pc"
+  target_point_topic: "/tracking/guider_pc"
+  min_height: 0.1
+  cluster_tolerance: 1.5
+  resolution: 0.2
+  min_cluster_size: 300
+  max_cluster_size: 85000
+  cluster_algorithm: "incremental_euclidean"
+  dbscan_core_min_points: 1
+  selection_temporal_weight: 0.25
+  selection_min_score: 0.05
+  selection_max_centroid_jump: 8.0
+  target_group_mode: "off"
+  target_group_enabled: false
+  target_refine_mode: "guide_radius"
+  target_refine_radius: 20.0
+  max_points: 1024
+  rosconsole_level: "info"
+  incremental: true
+
+  ground_filter_mode: "off"
+  ground_filter_margin: 0.3
+  filter_grid_size: 2.0
+  grid_max_height: 6.0
+  grid_height_threshold: 0.5
+
+  cluster_min_x: -10000
+  cluster_max_x: 10000
+  cluster_min_y: -10000
+  cluster_max_y: 10000
+  cluster_min_z: -10000
+  cluster_max_z: 10000
+
+  # Recover only real LiDAR returns from the Y20 upper horizontal-tail area.
+  priority_roi_enabled: true
+  priority_roi_min_x: 20.0
+  priority_roi_max_x: 40.0
+  priority_roi_min_y: -25.5
+  priority_roi_max_y: -11.0
+  priority_roi_min_z: 11.5
+  priority_roi_max_z: 17.0

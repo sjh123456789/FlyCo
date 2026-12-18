@@ -1,0 +1,83 @@
+<launch>
+  <!-- Scene-specific parameters -->
+  <arg name="scenario"           value="y20"/>
+  <arg name="map_size_x"         value="80.0"/>
+  <arg name="map_size_y"         value="90.0"/>
+  <arg name="map_size_z"         value="40.0"/>
+  <arg name="map_back_x"         value="-10.0"/>
+  <arg name="map_back_y"         value="-40.0"/>
+  <arg name="virtual_ceil"       value="35.0"/>
+  <arg name="ground_height"      value="0.0"/>
+  <arg name="ground_pos"         value="0.0"/>
+  <arg name="top_height"         value="33.0"/>
+  <arg name="max_visible_dist"   value="35.0"/>
+  <arg name="mapping_vis_z_max"  value="34.5"/>
+  <arg name="mapping_vis_z_min"  value="-1.0"/>
+  <arg name="local_length"       value="8.0"/>
+  <arg name="global_overlap"     value="8.0"/>
+  <arg name="coverage_objective" value="99.8"/>
+  <arg name="max_cvx_range"      value="10.0"/>
+  <arg name="global_solving"     value="120.0"/>
+  <arg name="vis_inf"            value="0.55"/>
+  <arg name="tsp_horizon"        value="80.0"/>
+  <arg name="max_vel"            value="1.0"/>
+  <arg name="drone_radius"       value="0.9"/>
+  <arg name="vp_sample_dist"     value="6.0"/>
+  <arg name="vp_max_vis_dist"    value="12.0"/>
+  <arg name="vp_safe_height"     value="1.8"/>
+  <arg name="vp_max_iter_num"    value="5"/>
+  <arg name="vp_save_lower"      value="1"/>
+  <arg name="min_view_incidence_cos" value="0.35"/>
+  <arg name="pitch_upper_degs"   value="75.0"/>
+  <arg name="mesh_sample_size"   value="8000"/>
+  <arg name="fov_h"              value="45.0"/>
+  <arg name="fov_w"              value="50.0"/>
+  <!-- Colorize the online target map from RGB-D without loading a prebuilt PLY. -->
+  <arg name="enable_rgb_mapping" value="true"/>
+  <arg name="rgb_use_online_target" value="true"/>
+  <arg name="rgb_publish_cumulative" value="true"/>
+  <arg name="rgb_target_max_distance" value="0.6"/>
+  <arg name="rgb_target_update_interval" value="0.5"/>
+  <arg name="rgb_publish_map_period" value="0.5"/>
+
+  <include file="$(find flyco_planner_manager)/launch/demo/param.xml">
+    <arg name="scenario"           value="$(arg scenario)"/>
+    <arg name="map_size_x"         value="$(arg map_size_x)"/>
+    <arg name="map_size_y"         value="$(arg map_size_y)"/>
+    <arg name="map_size_z"         value="$(arg map_size_z)"/>
+    <arg name="map_back_x"         value="$(arg map_back_x)"/>
+    <arg name="map_back_y"         value="$(arg map_back_y)"/>
+    <arg name="virtual_ceil"       value="$(arg virtual_ceil)"/>
+    <arg name="ground_height"      value="$(arg ground_height)"/>
+    <arg name="ground_pos"         value="$(arg ground_pos)"/>
+    <arg name="top_height"         value="$(arg top_height)"/>
+    <arg name="max_visible_dist"   value="$(arg max_visible_dist)"/>
+    <arg name="mapping_vis_z_max"  value="$(arg mapping_vis_z_max)"/>
+    <arg name="mapping_vis_z_min"  value="$(arg mapping_vis_z_min)"/>
+    <arg name="local_length"       value="$(arg local_length)"/>
+    <arg name="global_overlap"     value="$(arg global_overlap)"/>
+    <arg name="coverage_objective" value="$(arg coverage_objective)"/>
+    <arg name="max_cvx_range"      value="$(arg max_cvx_range)"/>
+    <arg name="global_solving"     value="$(arg global_solving)"/>
+    <arg name="vis_inf"            value="$(arg vis_inf)"/>
+    <arg name="tsp_horizon"        value="$(arg tsp_horizon)"/>
+    <arg name="max_vel"            value="$(arg max_vel)"/>
+    <arg name="drone_radius"       value="$(arg drone_radius)"/>
+    <arg name="vp_sample_dist"     value="$(arg vp_sample_dist)"/>
+    <arg name="vp_max_vis_dist"    value="$(arg vp_max_vis_dist)"/>
+    <arg name="vp_safe_height"     value="$(arg vp_safe_height)"/>
+    <arg name="vp_max_iter_num"    value="$(arg vp_max_iter_num)"/>
+    <arg name="vp_save_lower"      value="$(arg vp_save_lower)"/>
+    <arg name="min_view_incidence_cos" value="$(arg min_view_incidence_cos)"/>
+    <arg name="pitch_upper_degs"   value="$(arg pitch_upper_degs)"/>
+    <arg name="mesh_sample_size"   value="$(arg mesh_sample_size)"/>
+    <arg name="fov_h"              value="$(arg fov_h)"/>
+    <arg name="fov_w"              value="$(arg fov_w)"/>
+    <arg name="enable_rgb_mapping" value="$(arg enable_rgb_mapping)"/>
+    <arg name="rgb_use_online_target" value="$(arg rgb_use_online_target)"/>
+    <arg name="rgb_publish_cumulative" value="$(arg rgb_publish_cumulative)"/>
+    <arg name="rgb_target_max_distance" value="$(arg rgb_target_max_distance)"/>
+    <arg name="rgb_target_update_interval" value="$(arg rgb_target_update_interval)"/>
+    <arg name="rgb_publish_map_period" value="$(arg rgb_publish_map_period)"/>
+  </include>
+</launch>
